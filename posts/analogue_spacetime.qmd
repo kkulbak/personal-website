@@ -1,0 +1,63 @@
+---
+title: "Analogue Spacetime"
+date: 2026-09-09
+---
+
+Today, I had the first lecture of my course titled "From Particles to Stars". This is a course dedicated to teaching special relativity with illustrations from particle physics and astrophysics. Naturally, we started with the derivation of the Lorentz transformation by observing simple effects like time dilation and length contraction. The derivation was very standard, exactly like the one presented in Classical Mechanics by David Morin. After we were done with the lecture, one of my friends asked: "Why does the transformation we need have to be linear?" The first thought that popped into my mind was suggesting him to read the first four chapters of The Classical Theory of Fields by Landau and Lifshitz. The derivation they provide is definitely not pedagogical. But it is very insightful, especially for answering this type of fundamental questions. I will briefly summarize this derivation.
+
+**Axioms**
+
+1. An *event* is described by the spacetime coordinates $(t, x, y, z)$
+
+2. There is a maximum speed of *signals* dictating the interactions between bodies, independent from the observed, denoted by $c$.
+
+3. The spacetime is homogeneous and isotropic.
+
+Assume that, in a reference frame $K$, a signal is sent from $(x_1, y_1, z_1)$ at time $t_1$ and received at $(x_2, y_2, z_2)$ at time $t_2$. We have
+$$(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2 - c^2 (t_2-t_1)^2=0.$$
+Since the speed of the signal is independent from the observer, in a different reference frame $K'$ where the coordinates are denoted as $(t,x,y,z)$, we also have
+$$(x'_2-x'_1)^2 + (y'_2-y'_1)^2 + (z'_2-z'_1)^2 - c^2 (t'_2-t'_1)^2=0.$$
+For *any* two events, we can define the quantity
+$$s_{12} = \sqrt{c^2 (t_2-t_1)^2 - (x_2-x_1)^2 - (y_2-y_1)^2 - (z_2-z_1)^2}.$$
+If the two events are infinitely close to each other, we have
+$$ds^2 = c^2 dt^2 - dx^2 - dy^2 - dz^2.$$
+As shown before, if $ds=0$ for one observer $K$, we also have $ds'^2 = 0$ for any observer $K'$. For two arbitrary events, since $ds$ and $ds'$ are infinitesimals of the same order, they should be proportional:
+$$ds^2 = ads'^2.$$
+We can directly make some observations about $a$. By the homogeneity of spacetime, $a$ cannot depend on any coordinate $(t,x,y,z)$. By the isotropy of space, it cannot depend on the direction of the relative velocity of the two observers. Kinematically, the only remaining variable $a$ can depend on is the magnitude of the relative velocity of $K$ and $K'$.
+Let's consider three references: $K$, $K_1$ and $K_2$. Let $v_1$ and $v_2$ be the speeds of $K_1$ and $K_2$ relative to $K$. Then,
+$$ds^2=a(v_1)ds_1^2, \quad ds^2=a(v_2)ds_2^2.$$
+Similarly, by defining $v_{12}$ as the speed of $K_2$ relative to $K_1$, we can write
+$$ds_1^2 = a(v_{12})ds_2^2.$$
+This gives us
+$$\frac{a(v_2)}{a(v_1)}=a(v_{12}).$$
+Here, $v_{12}$ does not only depend on the magnitude of the velocities of $K_1$ and $K_2$ relative to $K$, but also on their orientation. Since $a(v_1)$ and $a(v_2)$ do not contain this information, we can deduce that $a=1$, or
+$$ds^2 = ds'^2.$$
+We have derived the invariant interval only using the three axioms listed above. I will not go into deriving it, but the Lorentz transform can be obtained by observing that the only transformations preserving the invariant interval are the rotations in the 4D pseudo-Euclidean space $(t, x, y, z)$. Also, it should be noted that a very similar (and much older) approach by Ignatowsky can be found under the title [Some general remarks on the relativity principle](https://en.wikisource.org/wiki/Translation%3ASome_General_Remarks_on_the_Relativity_Principle).
+
+This result is definitely very elegant, specifically because of how many axioms it builds on. However, one important thing to notice is that we never specified what this *signal speed* really is. By incorporating electrodynamics in our derivations, we would see that this speed is in fact the speed of light, which is a fact supported by the experiments.
+
+However, looking at this derivation, I had a question: What if $c$ wasn't the speed of light? What if we considered these kinematic equations in a medium like a fluid, or a lattice system? Can we formulate a *theory of relativity* for these finite-speed systems, and can that give us any insight about these systems?
+
+Of course, it was not hard to see that I wasn't the first person to think about this. In fact, this question was investigated so deeply that there are many review papers covering all the work done on this question. One that I found very intersting is [Analogue gravity](https://doi.org/10.1007/s41114-026-00064-9) by Carlos Barceló, Stefano Liberati, and Matt Visser. It is a very detailed review with over 200 pages, so naturally I didn't have time to read it all. However, I had a chance to go through some interesting results they share.
+
+The simplest result is that by investigating *geometric acoustics* in a fluid, i.e. sound rays, we can find an equation describing the *sound cone*, equivalent of the light cone in standard special relativity. Here, however, there is an important distinction. In axiom (3), we assumed the spacetime was isotropic for our solution. This is no longer the case, because the fluid medium has a well-defined velocity field all through the medium. This results in a modified equation for the sound cone,
+$$-c_s^2 dt^2 + (d\mathbf{x} - \mathbf{v}dt)^2.$$
+This modified equation results in the tilting of the sound cone for different velocities.
+
+![A moving fluid will tip the “sound cones” as it moves. Supersonic flow will tip the sound cones past
+the vertical. Taken from Analogue gravity.](/pictures/tipping_sound_cone.png)
+
+It is also possible to observe *acoustic black holes* (to be precise, *dumb holes*) with Schwarzschild-like metric which doesn't allow sound rays to leave the event horizon inside the moving fluid.
+
+![Artistic impression of cascading sound cones (in the geometrical acoustics limit) forming an acoustic
+black hole when supersonic flow tips the sound cones past the vertical. Also taken from Analogue gravity.](/pictures/geometrical_acoustic_black_hole.png)
+
+Once we start looking at physical acoustics, and look for solutions of Lorentz invariant scalar field equations, we observe much more interesting phenomena. In his 1997 paper [Acoustic black holes](https://the-center-of-gravity.com/documents/78/Visser_Acoustic-black-holes-horizons-ergospheres-and-Hawking-radiation.pdf), Matt Visser invastiges a possibility of observing an equivalent of *Hawking radiation* in these systems.
+
+Another very interesting example, especially for me, is the application of this analogy to magnetic systems. Since I have almost two years spent working in magnetization dynamics, seeing applications of more abstract concepts in this field excites me. In the paper by [Shiino et al.](http://dx.doi.org/10.1103/PhysRevLett.117.087203), they investigate the dynamics of antiferromagnetic domain walls driven by spin-orbit torques. This time, defining the *signal* speed as the maximum spin-wave group velocity, they conclude that the domain walls undergo *length contraction* as their propagation speed approaches the maximum limit:
+$$\lambda = \lambda_{\text{eq}} \sqrt{1-\left( \frac{v}{v_{\text{max}}} \right)^2},$$
+where $\lambda$ and $\lambda_{\text{eq}}$ are the observed and equilibrium widths of the domain walls, $v$ and $v_{\text{max}}$ are the speed and maximum speed.
+
+Of course, these analogies are only ways for us to interpret the physical results of the systems that we investigate, and by themselves they don't suggest anything that cannot be explained without considering any relativistic arguments. However, they are definitely interesting and gives us insight about how seemingly unrelated fields of physics can appear in each others domains. There is one quote I saw in the footnotes of *Analogue gravity* that I would like to use to conclude:
+
+> Analogies, it is true, decide nothing, but they can make one feel more at home.  ~ Sigmund Freud 

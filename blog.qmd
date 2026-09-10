@@ -4,7 +4,8 @@ title: "Blog"
 
 ## Posts
 
-- [Last month's reading (June 15 - July 12)](posts/last_month_june_15_july_12.qmd)
+- [Analogue Spacetime](posts/analogue_spacetime.qmd)
+- [Latest reading (June 15 - July 12)](posts/reading_june_15_july_12.qmd)
 - [End of my internship at LLR](posts/LHCb_internship.qmd)
 - [Manuscript is out!](posts/manuscript.qmd)
 - [A Tweet and the Raindrop](posts/raindrop.qmd)
